@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<htm lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Hanna's Portfolio</title>
+        <link rel="stylesheet" type="text/css" href="portfolio.css">
+    </head>
+    <body>
+        <div class="Navbar">
+            <a class="active" href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#GitHub">GitHub</a>
+            <a href="#Contact">Contact</a>
+        </div>
+        <!--HOME Section-->
+        <section id="Home" class="home-section">
+            <!--Background Video Section-->
+            <video autoplay muted loop id="Typing_Video">
+                <source src="images/video/Typing.mp4" type="video/mp4">
+                <!--Display message if video fails to run-->
+                Your browser does not support HTML5 video.
+            </video>
+            <!--Text over the Video-->   
+            <div class="Video_Text">
+                <h1 class="white-text">My Portfolio</h1>
+                <p class="center">
+                    <q>The computer programmer is a creator of universes for which he alone is the lawgiver.
+                    <br>No playwright, no stage director, no emperor, however powerful, has ever exercised such absolute
+                    authority to arrange a stage or field of battle and to command such unswervingly dutiful actors or troops. </q>
+                    <br><br> 
+
+                    -Joseph Weizenbaum
+                    <br><br> 
+
+                    My name is Hanna. Welcome to my portfolio website. On it, I will tell you about my background and experience.
+                    <br><br>
+
+                    Thank you for stopping by and enjoy!
+                </p>
+            </div>
+        </section>  
+        <!--About section-->
+        <section class="Row" id="About">
+            <!--Left column-->
+            <div class="Column_2">
+                <img src="images/laptop.jpg" alt="Laptop Screen">
+            </div>
+            <!--Right column-->
+            <div class="Column_1">
+                <h1>About</h1>
+                <p>
+                    I am a software developer who loves to code! I am motivated and hardworking with a passion for learning
+                    new skills and expanindg my knowledge.
+                    <br><br>
+                    In my free time I love spending times outdoors, hiking, relaxing at the beach and traveling whenever I
+                    get the chance. My dog is my favorite adventure companion, and together we enjoy exploring new trails and destinations.  am passionate about
+                    learning, personal growth, and creating meaningful experiences wherever life takes me.    
+                    <br><br>
+                    I am a graduate of 
+                    <a href="https://www.learncodinganywhere.com" target="_blank">The Tech Academy</a>’s 
+                    Software Developer Boot Camp, and trained and experienced in the following web and
+                    programming languages: HTML, CSS, JavaScript, SQL, C# and more.
+                    <br><br>
+                    I am a full-stack developer and would love to work with you on your project.
+                    <a href="#Contact">Contact me below!</a>
+                </p>
+            </div>    
+        </section>
+        <!--GitHub section-->
+        <section class="Row" id="GitHub">
+            <!--Left column-->
+            <div class="Column_1">
+                <h1>GitHub</h1>
+                <p class="center">
+                    You can view my coding projects on my GitHub profile here:    
+                    <br><br>
+                    <a href="https://github.com/hmatei" target="_blank">Visit My Github</a>
+                </p>    
+            </div>
+            <!--Right column-->
+            <div class="Column_2">
+                <a href="https://github.com/hmatei" target="_blank">
+                    <img src="images/GitHub.png" alt="GitHub Logo">
+                </a>
+            </div>
+        </section>
+        <!--Contact section-->
+        <section class="Row" id="Contact">
+            <!--Contact image, left column-->
+            <div class="Column_2">
+                <img src="images/contactus.jpg" alt="Contact_Image">
+            </div>
+            <!--Contact form, right column-->
+            <div class="Column_1">
+                <h1>Contact</h1>
+                <form id="contactForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Please enter your full name here" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Please enter your email here" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" placeholder="Please write your message here" required></textarea>
+
+                    <input type="submit" value="SUBMIT">
+                    <!--Javascript displays the submitted message here-->
+                    <div id="formMessage" class="success-message"></div>
+                </form>
+            </div>
+        </section>
+        <!--Footer section-->
+        <footer>
+            <p class="center">
+                &copy; 2026 H.Matei Portfolio
+            </p>
+        </footer>
+        <!--Javascript back-to-top button-->
+        <button id="backToTop" title="Return to the top of the page">
+            Top
+        </button>
+        <!--Links Javascript file-->
+        <script src="portfolio.js"></script>
+    </body>    
+</html>
