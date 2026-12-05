@@ -16,6 +16,11 @@ This website was build using:
 - HTML5
 - CSS
 - JavaScript
+- Bootstrap
+- Python
+- SQL
+- SQLite
+- Django
 
 The Portfolio includes:
 
